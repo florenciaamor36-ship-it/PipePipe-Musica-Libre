@@ -1,0 +1,15 @@
+{
+  "pluginId": "com.daniel.pipemusic.archive",
+  "name": "Música Libre IA",
+  "versionCode": 1,
+  "versionName": "0.1.0-preview",
+  "apiVersion": "1.0",
+  "author": "Daniel",
+  "entryClass": "com.zapia.pipemusic.InternetArchiveMusicPlugin",
+  "description": "Buscador y reproductor de música de netlabels con licencia abierta en Internet Archive. Sin cuenta, API key ni suscripción.",
+  "icon": "icon.png",
+  "theme": {
+    "light": "#00A88F",
+    "dark": "#00A88F"
+  }
+}
