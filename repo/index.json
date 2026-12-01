@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "name": "PipePipe Musica Libre",
+  "plugins": [
+    {
+      "pluginId": "com.daniel.pipemusic.archive",
+      "name": "Música Libre IA",
+      "versionCode": 1,
+      "versionName": "0.1.0-preview",
+      "apiVersion": "1.0",
+      "author": "Daniel",
+      "package": "https://raw.githubusercontent.com/florenciaamor36-ship-it/PipePipe-Musica-Libre/main/repo/MusicaLibreIA-1.ppp",
+      "source": "https://github.com/florenciaamor36-ship-it/PipePipe-Musica-Libre",
+      "sha256": "de2f1cb139284c2f245591133718b4455779a7d3f00ace05b5b2c91ad258d6f3",
+      "signature": "OC4AsMPx3jNcUTrjmWDbhcjkA+OQpr0o0RojgAN6/BQ7P9M5cwW6SIbmQv+LBaeJSYBUUwtXCUnCGAeAFud+Cw==",
+      "publicKey": "uk4zfgmeOFVoX7+mfoEKgvLx1t5oHDI6PpSJHydfbKU=",
+      "description": "Buscador y reproductor de música de netlabels con licencia abierta en Internet Archive. Sin cuenta, API key ni suscripción.",
+      "nsfw": false
+    }
+  ]
+}
